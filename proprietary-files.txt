@@ -776,7 +776,7 @@ vendor/etc/locale/plmn_delta_zh-rHK.bin
 vendor/etc/locale/plmn_delta_zh-rTW.bin
 vendor/etc/mtu-conf.xml
 vendor/etc/pdpcnt-conf.xml
-vendor/etc/plmn_delta_hktw.bin
+vendor/etc/plmn_delta_chn.bin
 vendor/etc/plmn_delta_ltn.bin
 vendor/etc/qms_log_config
 vendor/etc/ssg/ta_config.json
@@ -1119,9 +1119,9 @@ system_ext/framework/vendor.qti.ims.callinfo-V1.0-java.jar|01600943ae9e7817ad688
 system_ext/framework/vendor.qti.ims.configservice-V1.0-java.jar|f4d15a0fab5de1c16e41c268467ffe17fdf2d566
 system_ext/framework/vendor.qti.ims.configservice-V1.1-java.jar|317a2072912ae494402fbb9d137efa1388ad326a
 system_ext/framework/vendor.qti.ims.connection-V1.0-java.jar|581ee279bf7cf40f12ae1dd7a0eead22822ffcbd
-system_ext/lib64/libimscamera_jni.so|ae7b9dc964cb0d3939e09d91af096b207c978830
-system_ext/lib64/libimsmedia_jni.so|d219e8668bf11c9ae82141e5515c136ffdcc65c5
-system_ext/app/ImsRcsService/ImsRcsService.apk|f3471d5e42f8378db1f2f4052f2b257d309a4d7c
+# [o1q CHC omitted] system_ext/lib64/libimscamera_jni.so|ae7b9dc964cb0d3939e09d91af096b207c978830
+# [o1q CHC omitted] system_ext/lib64/libimsmedia_jni.so|d219e8668bf11c9ae82141e5515c136ffdcc65c5
+# [o1q CHC omitted] system_ext/app/ImsRcsService/ImsRcsService.apk|f3471d5e42f8378db1f2f4052f2b257d309a4d7c
 system_ext/framework/vendor.qti.ims.factory-V1.0-java.jar|2fc5a2d1304b4acf75ff45bb2a179d61bbe0271a
 system_ext/framework/vendor.qti.ims.factory-V1.1-java.jar|f581edbe68a9f60bd8071b1e8227c447d950e755
 system_ext/framework/vendor.qti.ims.factory-V2.0-java.jar|191b8b2b5740443a04a5f1d0641ae8f9ebf2ef7b
@@ -1138,7 +1138,7 @@ system_ext/framework/vendor.qti.ims.configaidlservice-V1-java.jar|bb3a162c03e9cd
 system_ext/framework/vendor.qti.ims.connectionaidlservice-V1-java.jar|69f11ce206e25f8d3e98ef38b3db7111dcb18df9
 system_ext/framework/vendor.qti.ims.datachannelservice-V1-java.jar|7f749661fe25a275b6399759d71eeca6fc46d333
 system_ext/framework/vendor.qti.ims.datachannelservice-V2-java.jar|46414e08d69e381feb3bd2f4be970834f7bc94c5
-system_ext/framework/vendor.qti.ims.datachannelservice-V3-java.jar|83c5e2c118eb72982a428dac0617cd3789749973
+# [o1q CHC omitted] system_ext/framework/vendor.qti.ims.datachannelservice-V3-java.jar|83c5e2c118eb72982a428dac0617cd3789749973
 system_ext/framework/vendor.qti.ims.factoryaidlservice-V1-java.jar|05146eb1e445130c9649de504db34a1bd4f6ca99
 system_ext/framework/vendor.qti.ims.imscmaidlservice-V1-java.jar|03e35637e1b2e817bea6e1fb307d1296143a75ae
 system_ext/framework/vendor.qti.ims.rcsconfig-V1.0-java.jar|ca52d4c3ffa5d60eabea0c186c7871bc052b5725

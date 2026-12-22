@@ -194,11 +194,7 @@ vendor.media.omx=0
 #NFC
 ro.vendor.nfc.feature.chipname=NXP_SN100U
 ro.vendor.nfc.info.antpos=1
-ro.vendor.nfc.info.antposX=37.8
-ro.vendor.nfc.info.antposY=76.0
 ro.vendor.nfc.info.deviceFoldable=false
-ro.vendor.nfc.info.deviceHeight=161.5
-ro.vendor.nfc.info.deviceWidth=75.6
 ro.vendor.nfc.info.felicaAntposX=531
 ro.vendor.nfc.info.felicaAntposY=254
 ro.vendor.nfc.support.advancedsetting=true
